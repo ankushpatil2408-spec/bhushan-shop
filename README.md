@@ -1,20 +1,69 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Bhushan Chainees Website
 
-# Run and deploy your AI Studio app
+A modern, responsive restaurant website created as a demo project for **Bhushan Chainees**.
 
-This contains everything you need to run your app locally.
+## Features
 
-View your app in AI Studio: https://ai.studio/apps/d748d0a0-bfbe-4f85-a16e-b3fd72afbba0
+* Responsive Design
+* Modern UI/UX
+* Hero Banner
+* About Section
+* Food Menu
+* Special Offers
+* Customer Reviews
+* Gallery
+* Contact Form
+* Google Maps Integration
+* Mobile Friendly
+* SEO Optimized
 
-## Run Locally
+## Technologies Used
 
-**Prerequisites:**  Node.js
+* HTML5
+* CSS3
+* JavaScript
 
+## Project Structure
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+```
+Bhushan-Chainees/
+│
+├── index.html
+├── style.css
+├── script.js
+├── assets/
+│   ├── images/
+│   ├── icons/
+│   └── logo/
+└── README.md
+```
+
+## Installation
+
+1. Download or clone the project.
+2. Open the project folder.
+3. Double-click `index.html` or run it using VS Code Live Server.
+
+## Website Sections
+
+* Home
+* About
+* Menu
+* Special Offers
+* Gallery
+* Customer Reviews
+* Contact
+* Google Maps
+
+## Future Improvements
+
+* Online Table Booking
+* Online Food Ordering
+* Admin Dashboard
+* Payment Gateway
+* WhatsApp Ordering
+* QR Code Menu
+
+## License
+
+This project is created for educational and demo purposes only.
