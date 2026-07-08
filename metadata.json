@@ -1,0 +1,6 @@
+{
+  "name": "Bhushan Chinese Restaurant",
+  "description": "A premium, modern web experience for Bhushan Chinese Restaurant (Bhushan Chainees), featuring a rich Chinese menu, reviews, online ordering simulator, and an AI dining assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
